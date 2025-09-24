@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator - Find Your Exact Age</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎂 Age Calculator</h1>
+        
+        <div class="input-group">
+            <label>Enter Your Birth Date:</label>
+            <div class="date-inputs">
+                <div class="input-field">
+                    <input type="number" id="day" placeholder="Day" min="1" max="31">
+                    <div class="error-message" id="day-error">Invalid day</div>
+                </div>
+                <div class="input-field">
+                    <input type="number" id="month" placeholder="Month (1-12)" min="1" max="12">
+                    <div class="error-message" id="month-error">Month must be 1-12</div>
+                </div>
+                <div class="input-field">
+                    <input type="text" id="year" placeholder="Year (e.g. 2003, 1985)" maxlength="4">
+                    <div class="error-message" id="year-error">Invalid year</div>
+                </div>
+            </div>
+        </div>
+
+        <button class="calculate-btn" onclick="calculateAge()">
+            Calculate My Age
+        </button>
+
+        <div class="result" id="result">
+            <div class="age-display">
+                <span class="age-number" id="main-age">25</span>
+                <span class="age-text">Years Old</span>
+            </div>
+
+            <div class="detailed-age">
+                <div class="age-item">
+                    <span class="age-value" id="years">25</span>
+                    <span class="age-label">Years</span>
+                </div>
+                <div class="age-item">
+                    <span class="age-value" id="months">5</span>
+                    <span class="age-label">Months</span>
+                </div>
+                <div class="age-item">
+                    <span class="age-value" id="days">15</span>
+                    <span class="age-label">Days</span>
+                </div>
+            </div>
+
+            <div class="additional-info">
+                <div class="info-row">
+                    <span class="info-label">Total Days Lived:</span>
+                    <span class="info-value" id="total-days">9,000</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Total Hours:</span>
+                    <span class="info-value" id="total-hours">216,000</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Total Minutes:</span>
+                    <span class="info-value" id="total-minutes">12,960,000</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Next Birthday:</span>
+                    <span class="info-value" id="next-birthday">In 200 days</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Day of Week Born:</span>
+                    <span class="info-value" id="birth-day">Monday</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
